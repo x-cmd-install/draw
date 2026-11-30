@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/x-cmd/draw/releases/461755618",
-  "assets_url": "https://api.github.com/repos/x-cmd/draw/releases/461755618/assets",
-  "upload_url": "https://uploads.github.com/repos/x-cmd/draw/releases/461755618/assets{?name,label}",
-  "html_url": "https://github.com/x-cmd/draw/releases/tag/v0.5.1",
-  "id": 461755618,
+  "url": "https://api.github.com/repos/x-cmd/draw/releases/462321466",
+  "assets_url": "https://api.github.com/repos/x-cmd/draw/releases/462321466/assets",
+  "upload_url": "https://uploads.github.com/repos/x-cmd/draw/releases/462321466/assets{?name,label}",
+  "html_url": "https://github.com/x-cmd/draw/releases/tag/v0.5.10",
+  "id": 462321466,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOUo_iK84bhdTi",
-  "tag_name": "v0.5.1",
+  "node_id": "RE_kwDOUo_iK84bjnc6",
+  "tag_name": "v0.5.10",
   "target_commitish": "main",
-  "name": "v0.5.1",
+  "name": "v0.5.10",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-28T18:06:55Z",
-  "updated_at": "2026-11-28T18:07:47Z",
-  "published_at": "2026-11-28T18:07:47Z",
+  "created_at": "2026-11-29T12:07:23Z",
+  "updated_at": "2026-11-29T12:08:16Z",
+  "published_at": "2026-11-29T12:08:16Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/x-cmd/draw/tarball/v0.5.1",
-  "zipball_url": "https://api.github.com/repos/x-cmd/draw/zipball/v0.5.1",
-  "body": "# draw v0.5.1\n\n## The codebase today\n\nEvery file in `src/`, `test/` and `scripts/`, by language:\n\n## What changed\n\n- fix(publish): 发包前把**浏览器包**也打出来 —— 不然 CDN 上取不到 IIFE(之前 tarball 里没有) (ac8741e)\n- fix(jsr): 给公开 API 补显式类型 —— JSR 的 slow-types 检查卡住,发布停在 0.3.0 (8a73c72)\n- feat(client): 球面那几个类型也从浏览器入口导出 (e280051)\n- fix(build): 浏览器包把 node:fs/node:module 标成 external(Worker 那条路用不到) (d17d103)\n- feat(client): autoRender 加 lazy 模式 —— 进视口才画(一页几十张图时别一次画完卡住主线程) (d0df125)\n- feat(echarts): 浏览器端单独一个入口 —— echarts 1MB+,不进主包 (5b74630)\n"
+  "tarball_url": "https://api.github.com/repos/x-cmd/draw/tarball/v0.5.10",
+  "zipball_url": "https://api.github.com/repos/x-cmd/draw/zipball/v0.5.10",
+  "body": "# draw v0.5.10\n\n## The codebase today\n\nEvery file in `src/`, `test/` and `scripts/`, by language:\n\n## What changed\n\n- fix(#185): 简谱的调号压标题 + 音符跑出画布;双翼(上下版)的两个数字叠在一起 (7a80ac7)\n"
 }
