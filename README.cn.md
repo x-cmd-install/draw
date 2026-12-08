@@ -30,9 +30,9 @@ x install draw
 
 评分最低的几项:
 
-- **Code-Review** (1/10) — Found 3/27 approved changesets -- score normalized to 1
-- **Maintained** (0/10) — project was created within the last 90 days. Please review its contents carefully
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Maintained** (0/10) — project was created within the last 90 days. Please review its contents carefully
+- **Code-Review** (1/10) — Found 3/27 approved changesets -- score normalized to 1
 
 ## 源代码
 
@@ -57,12 +57,12 @@ x install draw
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 34 | 13 | 0 | 5 | 26 | 170 |
-| last60d | 2026-10-07 | 40 | 14 | 0 | 6 | 28 | 405 |
-| 90d | 2026-09-07 | 40 | 14 | 0 | 6 | 28 | 406 |
-| last180d | 2026-06-09 | 40 | 14 | 0 | 6 | 28 | 406 |
-| 360d | 2025-12-11 | 40 | 14 | 0 | 6 | 28 | 406 |
-| last720d | 2024-12-16 | 40 | 14 | 0 | 6 | 28 | 419 |
+| 30d | 2026-11-08 | 33 | 13 | 0 | 5 | 26 | 170 |
+| last60d | 2026-10-09 | 40 | 14 | 0 | 6 | 28 | 405 |
+| 90d | 2026-09-09 | 40 | 14 | 0 | 6 | 28 | 406 |
+| last180d | 2026-06-11 | 40 | 14 | 0 | 6 | 28 | 406 |
+| 360d | 2025-12-13 | 40 | 14 | 0 | 6 | 28 | 406 |
+| last720d | 2024-12-18 | 40 | 14 | 0 | 6 | 28 | 419 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ draw 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T09:01:35Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T12:39:49Z._
