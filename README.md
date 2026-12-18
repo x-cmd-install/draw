@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9 · **Forks**: 1 · **Open issues**: 38 · **Contributors**: 8
+- **Stars**: 9 · **Forks**: 1 · **Open issues**: 39 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 15 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 30 · **Commits**: 460
+- **Releases**: 40 · **Merged PRs**: 15 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 31 · **Commits**: 460
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 33 | 7 | 0 | 5 | 9 | 138 |
-| last60d | 2026-10-17 | 40 | 15 | 0 | 8 | 30 | 406 |
-| 90d | 2026-09-17 | 40 | 15 | 0 | 8 | 30 | 447 |
-| last180d | 2026-06-19 | 40 | 15 | 0 | 8 | 30 | 447 |
-| 360d | 2025-12-21 | 40 | 15 | 0 | 8 | 30 | 447 |
-| last720d | 2024-12-26 | 40 | 15 | 0 | 8 | 30 | 460 |
+| 30d | 2026-11-18 | 33 | 6 | 0 | 4 | 8 | 138 |
+| last60d | 2026-10-19 | 40 | 15 | 0 | 8 | 29 | 406 |
+| 90d | 2026-09-19 | 40 | 15 | 0 | 8 | 31 | 447 |
+| last180d | 2026-06-21 | 40 | 15 | 0 | 8 | 31 | 447 |
+| 360d | 2025-12-23 | 40 | 15 | 0 | 8 | 31 | 447 |
+| last720d | 2024-12-28 | 40 | 15 | 0 | 8 | 31 | 460 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for draw lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:06:28Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:26:20Z._
