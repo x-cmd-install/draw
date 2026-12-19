@@ -14,14 +14,14 @@ x install draw
 
 ## Code insight
 
-Total: **108,227** lines of code across **363** files in the top 5 languages.
+Total: **111,383** lines of code across **365** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 79,644 | 13,789 | 2,661 | 228 |
+| TypeScript | 82,800 | 13,918 | 2,679 | 230 |
 | Yaml | 15,656 | 36 | 335 | 67 |
 | Json | 8,466 | 0 | 0 | 10 |
-| JavaScript | 4,247 | 889 | 332 | 57 |
+| JavaScript | 4,247 | 896 | 332 | 57 |
 | Python | 110 | 7 | 19 | 1 |
 
 ## OpenSSF Scorecard
@@ -31,8 +31,8 @@ Overall score: **5.2 / 10**
 Lowest-scoring checks:
 
 - **Maintained** (0/10) — project was created within the last 90 days. Please review its contents carefully
-- **CI-Tests** (-1/10) — no pull request found
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.24` (2026-12-01)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-19
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 15 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 31 · **Commits**: 460
+- **Releases**: 40 · **Merged PRs**: 15 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 31 · **Commits**: 467
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 33 | 6 | 0 | 4 | 8 | 138 |
-| last60d | 2026-10-19 | 40 | 15 | 0 | 8 | 29 | 406 |
-| 90d | 2026-09-19 | 40 | 15 | 0 | 8 | 31 | 447 |
-| last180d | 2026-06-21 | 40 | 15 | 0 | 8 | 31 | 447 |
-| 360d | 2025-12-23 | 40 | 15 | 0 | 8 | 31 | 447 |
-| last720d | 2024-12-28 | 40 | 15 | 0 | 8 | 31 | 460 |
+| 30d | 2026-11-19 | 33 | 6 | 0 | 4 | 8 | 145 |
+| last60d | 2026-10-20 | 36 | 15 | 0 | 8 | 29 | 413 |
+| 90d | 2026-09-20 | 40 | 15 | 0 | 8 | 31 | 454 |
+| last180d | 2026-06-22 | 40 | 15 | 0 | 8 | 31 | 454 |
+| 360d | 2025-12-24 | 40 | 15 | 0 | 8 | 31 | 454 |
+| last720d | 2024-12-29 | 40 | 15 | 0 | 8 | 31 | 467 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for draw lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:26:20Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:18:13Z._
