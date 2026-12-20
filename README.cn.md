@@ -26,12 +26,12 @@ x install draw
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.2 / 10**
+总评分: **4.9 / 10**
 
 评分最低的几项:
 
-- **Maintained** (0/10) — project was created within the last 90 days. Please review its contents carefully
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Maintained** (0/10) — project was created within the last 90 days. Please review its contents carefully
 - **Packaging** (-1/10) — packaging workflow not detected
 
 ## 源代码
@@ -51,18 +51,18 @@ x install draw
 
 ## 累计统计
 
-- **发布数**: 40 · **已合并 PR**: 15 · **开放 PR**: 0 · **已关闭 issue**: 8 · **开放 issue**: 31 · **提交数**: 467
+- **发布数**: 40 · **已合并 PR**: 16 · **开放 PR**: 0 · **已关闭 issue**: 8 · **开放 issue**: 31 · **提交数**: 468
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 33 | 6 | 0 | 4 | 8 | 145 |
-| last60d | 2026-10-20 | 36 | 15 | 0 | 8 | 29 | 413 |
-| 90d | 2026-09-20 | 40 | 15 | 0 | 8 | 31 | 454 |
-| last180d | 2026-06-22 | 40 | 15 | 0 | 8 | 31 | 454 |
-| 360d | 2025-12-24 | 40 | 15 | 0 | 8 | 31 | 454 |
-| last720d | 2024-12-29 | 40 | 15 | 0 | 8 | 31 | 467 |
+| 30d | 2026-11-20 | 25 | 5 | 0 | 4 | 7 | 111 |
+| last60d | 2026-10-21 | 36 | 16 | 0 | 8 | 29 | 399 |
+| 90d | 2026-09-21 | 40 | 16 | 0 | 8 | 31 | 454 |
+| last180d | 2026-06-23 | 40 | 16 | 0 | 8 | 31 | 455 |
+| 360d | 2025-12-25 | 40 | 16 | 0 | 8 | 31 | 455 |
+| last720d | 2024-12-30 | 40 | 16 | 0 | 8 | 31 | 468 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ draw 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T06:18:14Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:41:11Z._

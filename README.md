@@ -26,12 +26,12 @@ Total: **111,383** lines of code across **365** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.2 / 10**
+Overall score: **4.9 / 10**
 
 Lowest-scoring checks:
 
-- **Maintained** (0/10) — project was created within the last 90 days. Please review its contents carefully
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Maintained** (0/10) — project was created within the last 90 days. Please review its contents carefully
 - **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 15 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 31 · **Commits**: 467
+- **Releases**: 40 · **Merged PRs**: 16 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 31 · **Commits**: 468
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 33 | 6 | 0 | 4 | 8 | 145 |
-| last60d | 2026-10-20 | 36 | 15 | 0 | 8 | 29 | 413 |
-| 90d | 2026-09-20 | 40 | 15 | 0 | 8 | 31 | 454 |
-| last180d | 2026-06-22 | 40 | 15 | 0 | 8 | 31 | 454 |
-| 360d | 2025-12-24 | 40 | 15 | 0 | 8 | 31 | 454 |
-| last720d | 2024-12-29 | 40 | 15 | 0 | 8 | 31 | 467 |
+| 30d | 2026-11-20 | 25 | 5 | 0 | 4 | 7 | 111 |
+| last60d | 2026-10-21 | 36 | 16 | 0 | 8 | 29 | 399 |
+| 90d | 2026-09-21 | 40 | 16 | 0 | 8 | 31 | 454 |
+| last180d | 2026-06-23 | 40 | 16 | 0 | 8 | 31 | 455 |
+| 360d | 2025-12-25 | 40 | 16 | 0 | 8 | 31 | 455 |
+| last720d | 2024-12-30 | 40 | 16 | 0 | 8 | 31 | 468 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for draw lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:18:13Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:41:10Z._
