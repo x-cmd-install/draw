@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 26 | 5 | 0 | 3 | 6 | 69 |
-| last60d | 2026-10-29 | 35 | 15 | 0 | 8 | 32 | 364 |
-| 90d | 2026-09-29 | 41 | 16 | 0 | 8 | 34 | 472 |
-| last180d | 2026-07-01 | 41 | 16 | 0 | 8 | 34 | 473 |
-| 360d | 2026-01-02 | 41 | 16 | 0 | 8 | 34 | 473 |
-| last720d | 2025-01-07 | 41 | 16 | 0 | 8 | 34 | 486 |
+| 30d | 2026-11-29 | 24 | 5 | 0 | 2 | 6 | 69 |
+| last60d | 2026-10-30 | 35 | 15 | 0 | 8 | 32 | 364 |
+| 90d | 2026-09-30 | 41 | 16 | 0 | 8 | 34 | 472 |
+| last180d | 2026-07-02 | 41 | 16 | 0 | 8 | 34 | 473 |
+| 360d | 2026-01-03 | 41 | 16 | 0 | 8 | 34 | 473 |
+| last720d | 2025-01-08 | 41 | 16 | 0 | 8 | 34 | 486 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for draw lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:41:08Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:49:39Z._
